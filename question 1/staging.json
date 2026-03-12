@@ -1,0 +1,10 @@
+{
+  "db": {
+    "host": "staging-db",
+    "port": 5432
+  },
+  "service": {
+    "name": "example-service",
+    "timeout": 30
+  }
+}
