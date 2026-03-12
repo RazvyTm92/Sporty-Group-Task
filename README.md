@@ -1,68 +1,42 @@
-# Task Executor Framework – Extended
+# Python Take-Home Assignment
 
-This project extends the provided task executor framework with additional operational features.
+This repository contains the solutions for the Python take-home assignment.
 
-Added functionality:
+The project is organized into two independent tasks:
 
-- Retry logic with exponential backoff
-- Timeout handling for tasks
-- Additional task type: `shell_command`
+- **question1/** – Configuration conflict resolver
+- **question2/** – Extended task executor framework
 
-The goal is to improve reliability when executing operational tasks.
-
----
-
-# Demo
-
-Example run of the executor:
-
-![Demo](question2.gif)
+Each task directory contains its own:
+- implementation code
+- README with usage instructions
+- DECISIONS.md explaining design choices
+- unit tests
+- Dockerfile to run the task in a container
 
 ---
 
-# Running Locally
+## Setup
 
-Install dependencies:
+Install the required dependency:
 
 pip install -r requirements.txt
 
-Run the executor:
-
-python executor.py
-
 ---
 
-# Running Tests
+## Running Tests
 
-Run the unit tests:
+Run all tests from the repository root:
 
 python -m pytest
 
 ---
 
-# Running with Docker
+## Task Details
 
-Build the container:
+Detailed instructions and usage examples for each task are available in:
 
-docker build -t task-executor .
+question1/README.md  
+question2/README.md
 
-Run the executor:
-
-docker run task-executor
-
-Run tests inside the container:
-
-docker run task-executor python -m pytest
-
----
-
-# Example Task
-
-Example configuration used by the executor:
-
-```python
-TaskConfig(
-    task_id="hello-test",
-    task_type="shell_command",
-    target="echo hello world"
-)
+Each task can also be executed using the Dockerfile provided in its directory.
